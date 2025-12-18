@@ -164,8 +164,12 @@ HousePricePrediction/
 ## Dataset
 The dataset used in this project is the California housing dataset, which contains information about various features of houses in California, such as location, number of rooms, and median income.
 
-## Author
-This project was developed by Seth Rensei.
+---
 
-## License
-This project is licensed under the MIT License.
+📄 License
+
+This project is provided for educational and demonstration purposes.
+
+👤 Author
+
+Machine Learning project developed as part of a data science learning journey.
